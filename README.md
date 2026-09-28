@@ -1,16 +1,27 @@
-# React + Vite
+# Accenteur
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Accenteur is a web application written in Javascript to accentuate latin texts according to the liturgical rules in force in the Roman Catholic Church.
 
-Currently, two official plugins are available:
+Its algorithms and data were adaptated from [Collatinus](https://github.com/biblissima/collatinus).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Its name comes from the french name of a little bird: the Dunnock (_Prunella modularis_).
 
-## React Compiler
+### Instructions for use
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Simply click on `index.html`.
 
-## Expanding the ESLint configuration
+### Demo
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Try Accenteur [here](https://brroman.github.io/accenteur/).
+
+### Technical details
+
+See the Wiki of Accenteur [here](https://github.com/BrRoman/accenteur/wiki/).
+
+### Resources
+
+On [latin-ecclesiastic-accents](https://github.com/gregorio-project/latin-ecclesiastic-accents), you will find the rules of the latin accentuation and a corpus of latin accented texts.
+
+### Thanks
+
+Great thanks to [Philippe Verkerk](https://github.com/PhVerkerk) from Collatinus for its counsels, patience and encouragements, and to [Élie Roux](https://github.com/eroux) for his advices about programming methods.
