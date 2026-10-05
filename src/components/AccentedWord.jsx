@@ -321,13 +321,7 @@ export default function AccentedWord({ word }) {
       found.push(word.replace("familias", "familĭas"));
     }
 
-    if (found.length === 0) {
-      if (word.search(/[!?:;]/) === -1 && count_vowels(word) > 2) {
-        found.push("<span className='red'>" + word + "</span>");
-      } else {
-        found.push(word);
-      }
-    } else {
+    if (found.length !== 0) {
       found = found.map((item) => quantity_to_accent(word, item));
     }
 
@@ -652,6 +646,20 @@ export default function AccentedWord({ word }) {
   }
 
   const accentedWord = accentify(word);
+  if (accentedWord.length === 0) {
+    if (word.search(/[!?:;]/) === -1 && count_vowels(word) > 2) {
+      return (
+        <span
+          className="word_not_found"
+          title="Accenteur non potuit hoc verbum invenire in lexico suo."
+        >
+          {word}
+        </span>
+      );
+    } else {
+      return <span>{word}</span>;
+    }
+  }
   if (accentedWord.length === 2) {
     return (
       <span className="double">
