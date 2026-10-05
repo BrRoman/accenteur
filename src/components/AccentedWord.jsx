@@ -628,18 +628,23 @@ export default function AccentedWord({ word }) {
         );
       }
 
-      return (
-        <span
-          className="double word_checked_and_false"
-          title="Hoc verbum erat falso accentizatum in textu tuo. Accenteur correxit illud."
-        >
-          {corrected[0]}
-          <span className="red" style="cursor: pointer;">
-            ?
+      if (corrected.length === 2) {
+        return (
+          <span
+            className="double word_checked_and_false"
+            title="Hoc verbum erat falso accentizatum in textu tuo. Accenteur correxit illud."
+          >
+            {corrected[0]}
+            <span
+              className="question_mark"
+              title="Preme ut eligas inter duas formas."
+            >
+              ?
+            </span>
+            {corrected[1]}
           </span>
-          {corrected[1]}
-        </span>
-      );
+        );
+      }
     }
 
     return <span>{word}</span>;
@@ -664,13 +669,12 @@ export default function AccentedWord({ word }) {
     return (
       <span className="double">
         {accentedWord[0]}
-        <button
-          className="border-0 bg-transparent p-0 mx-2 cursor-pointer"
-          data-bs-toggle="modal"
-          data-bs-target="#choice_dialog"
+        <span
+          className="question_mark"
+          title="Preme ut eligas inter duas formas."
         >
           ?
-        </button>
+        </span>
         {accentedWord[1]}
       </span>
     );
