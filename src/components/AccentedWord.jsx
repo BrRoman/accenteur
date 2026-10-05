@@ -156,6 +156,18 @@ export default function AccentedWord({ word }) {
     },
   ];
 
+  const desaccentify = (word) =>
+    word
+      .split("")
+      .map((char) =>
+        char === "\u0301"
+          ? ""
+          : accented.indexOf(char) !== -1
+            ? vowels[accented.indexOf(char)]
+            : char,
+      )
+      .join("");
+
   function accentify(word) {
     const isCapitalized = is_uppercase(word);
     const lowerWord = word.toLowerCase();
