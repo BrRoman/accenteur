@@ -1,3 +1,28 @@
 span {
   white-space: pre-line;
 }
+
+.double,
+.question_mark,
+.word_not_found,
+.word_checked_and_false {
+  font-weight: bold;
+}
+
+.double {
+  font-color: #000;
+}
+
+.question_mark {
+  color: red;
+  cursor: pointer;
+  margin: 0 0.2rem;
+}
+
+.word_not_found {
+  color: red;
+}
+
+.word_checked_and_false {
+  color: green;
+}

@@ -11,5 +11,9 @@ export default function AccentedText({ text }) {
     return <AccentedWord key={`${word}-${index}`} word={word} />;
   });
 
-  return <div className="md:h-full text-justify">{words}</div>;
+  return (
+    <div className="h-full max-h-64 text-justify overflow-auto border rounded m-0 p-2">
+      {words}
+    </div>
+  );
 }
