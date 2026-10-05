@@ -12,40 +12,43 @@ export default function App() {
   };
 
   return (
-    <main>
+    <main className="flex flex-col items-center justify-center">
       <header>
         <h1>Accenteur</h1>
         <h2>Numericum instrumentum ad latinos textus accentizandos</h2>
       </header>
 
-      <section className="flex flex-col md:flex-row md:gap-4">
-        <article className="flex-1 border rounded m-4 p-0">
+      <section className="w-full grid grid-cols-1 md:grid-cols-2 gap-4 p-4">
+        <article className="h-64 max-h-64 p-0">
           <textarea
             type="text"
             placeholder="Hic scribe textum tuum…"
             value={input}
             onChange={handleInputChange}
-            className="w-full h-64 m-0 p-2"
+            className="w-full h-full border rounded m-0 p-2 resize-none"
           />
         </article>
 
-        <article className="flex-1 relative border rounded m-4 p-2">
+        <article className="h-64 max-h-64 p-0">
           <AccentedText text={input} />
-          <FontAwesomeIcon
-            icon={faCopy}
-            className="absolute top-0 right-0 text-gray-400 hover:text-gray-100 hover:scale-110 transition-transform duration-300"
-          />
         </article>
+
+        <div></div>
+
+        <button className="flex items-center mx-auto justify-center bg-blue-700 hover:bg-blue-900 cursor-pointer text-gray-200 font-bold py-2 px-4 rounded">
+          <FontAwesomeIcon icon={faCopy} />
+          <p>Exscribere</p>
+        </button>
       </section>
 
-      <footer>
+      <footer className="mt-8 mb-4">
         <a
           href="https://github.com/BrRoman/accenteur"
-          title="View source code on GitHub"
+          title="Inspice codicem apud GitHub."
         >
           <FontAwesomeIcon
             icon={faGithub}
-            className="my-8 text-4xl text-gray-400 hover:text-gray-100 hover:scale-110 transition-transform duration-300"
+            className="text-4xl text-gray-400 hover:text-gray-100 hover:scale-110 transition-transform duration-300"
           />
         </a>
       </footer>
