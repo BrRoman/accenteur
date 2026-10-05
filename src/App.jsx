@@ -3,7 +3,6 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faGithub } from "@fortawesome/free-brands-svg-icons";
 import { faCopy } from "@fortawesome/free-solid-svg-icons";
 import AccentedText from "./components/AccentedText.jsx";
-import "./App.css";
 
 export default function App() {
   const [input, setInput] = useState("");
