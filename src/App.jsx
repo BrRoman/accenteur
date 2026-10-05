@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useRef } from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faGithub } from "@fortawesome/free-brands-svg-icons";
 import { faCopy } from "@fortawesome/free-solid-svg-icons";
@@ -6,9 +6,21 @@ import AccentedText from "./components/AccentedText.jsx";
 
 export default function App() {
   const [input, setInput] = useState("");
+  let outputRef = useRef(null);
 
   const handleInputChange = (e) => {
     setInput(e.target.value);
+  };
+
+  const handleCopyClick = () => {
+    navigator.clipboard.writeText(outputRef.current.innerText).then(
+      () => {
+        alert("Textus exscriptus est in memoria!");
+      },
+      (err) => {
+        alert("Error copying text to clipboard!");
+      },
+    );
   };
 
   return (
@@ -29,13 +41,16 @@ export default function App() {
           />
         </article>
 
-        <article className="h-64 max-h-64 p-0">
-          <AccentedText text={input} />
+        <article id="output" className="h-64 max-h-64 p-0">
+          <AccentedText text={input} ref={outputRef} />
         </article>
 
         <div></div>
 
-        <button className="flex items-center mx-auto justify-center bg-blue-700 hover:bg-blue-900 cursor-pointer text-gray-200 font-bold py-2 px-4 rounded">
+        <button
+          className="flex items-center mx-auto justify-center bg-blue-700 hover:bg-blue-900 cursor-pointer text-gray-200 font-bold py-2 px-4 rounded"
+          onClick={handleCopyClick}
+        >
           <FontAwesomeIcon icon={faCopy} />
           <p>Exscribere</p>
         </button>
