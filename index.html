@@ -2,12 +2,51 @@
 <html lang="en">
     <head>
         <meta charset="UTF-8" />
-        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+        <link rel="icon" type="image/svg+xml" href="/accenteur.png" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>accenteur</title>
     </head>
     <body>
-        <div id="root"></div>
+        <div id="root">
+            <div
+                style="
+                    width: 100vw;
+                    height: 100vh;
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: center;
+                    align-items: center;
+                    background-color: #262626;
+                    font-family: sans-serif;
+                    font-size: 2rem;
+                    margin: 0;
+                    padding: 0;
+                "
+            >
+                <h1 style="color: white">Accenteur</h1>
+                <h3 style="color: #bdbdbd">Afferuntur elementa…</h3>
+                <img
+                    src="wait.gif"
+                    alt="spinner-frame-1"
+                    style="
+                        width: 30px;
+                        background-color: #262626;
+                        animation-name: spin;
+                        animation-duration: 5000ms;
+                        animation-iteration-count: infinite;
+                        animation-timing-function: linear;
+                        @keyframes spin {
+                            from {
+                                transform: rotate(0deg);
+                            }
+                            to {
+                                transform: rotate(360deg);
+                            }
+                        }
+                    "
+                />
+            </div>
+        </div>
         <script type="module" src="/src/main.jsx"></script>
     </body>
 </html>
