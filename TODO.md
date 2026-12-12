@@ -1,11 +1,14 @@
-## Issues:
+<!-- TODO: Store user preferencies in IndexedDB. -->
+
+## <!-- TODO --> Issues:
+
 #11 Missing words of the Missale Romanum 2002
 #12 Inappropriate treatment of “Ave”
 #13 Greek words
 #14 Shortened form: "vi" omitted in 2nd person perfect indicative.
-    cognovisti(s) → cognosti(s)
+cognovisti(s) → cognosti(s)
 #15 Shortened form: "ve" omitted in 3rd person plural perfect indicative.
-    cognoverunt → cognorunt
+cognoverunt → cognorunt
 #17 Shortened form: all persons of future perfect, pluperfect indicative, and perfect subjunctive for perfect stems in ōv (?): ve is omitted.
 #22 Odium not accented.
 #23 Words in "eu-" not consistant.
@@ -13,8 +16,8 @@
 #25 Divide data.js into subfolders ("a", "b", "c" etc.)
 #26 Concedatque (uppercase).
 
+## <!-- TODO --> Words to add:
 
-## Words to add:
 adiacet (adjacet OK)
 appetamus
 basso, are ? bassari ?
