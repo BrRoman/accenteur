@@ -1,0 +1,30 @@
+#wait {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #262626;
+  font-family: sans-serif;
+  font-size: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  width: 30px;
+  background-color: #262626;
+  animation-name: spin;
+  animation-duration: 5000ms;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  @keyframes spin {
+    from {
+      transform: rotate(0deg);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+}
