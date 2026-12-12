@@ -1,3 +1,5 @@
+// TODO: Rewrite with Vitest.
+
 let counter = (success = failed = 0);
 
 const tests = [
